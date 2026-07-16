@@ -1,1 +1,1 @@
-# -Event-Driven-User-Activity-Processor-with-Apache-Kafka
+# Event-Driven-User-Activity-Processor-with-Apache-Kafka
